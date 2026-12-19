@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="preload"
+      href="public/font/FWC26.otf"
+      as="font"
+      type="font/otf"
+    />
+    <link rel="icon" href="public/img/FIFA-World-Cup-Logo-2026.png">
+</head>
+<body>
+   <div class="menu_page" id="menu_page">
+      
+      <div class="combat_link">
+        <ul>
+          <li><a href="joueur.html#combat">Combat avec stats de l'équipe</a></li>
+          <li><a href="tab.html">Page avec tabs</a></li>
+        </ul>
+      </div>
+
+    </div>
+          <button class="btn_burger" id="btn_burger"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"></path></svg></button>
+
+    <header>
+     <div class="nav">
+        <div class="border_line tab">
+          <div class="line_h green"></div>
+          <div class="line_h red"></div>
+          <div class="line_h lightgreen"></div>
+          <div class="line_h blue"></div>
+        </div>
+        <ul class="nav_link gauche">
+          <li class="link selected"><a href="#">Accueil</a></li>
+          <li class="link "><a href="#">Histoire</a></li>
+          <li class="link "><a href="#">Palmarès</a></li>
+        </ul>
+       
+        <ul class="nav_link droite">
+          <li class="link"><a href="#">Joueur</a></li>
+          <li class="link"><a href="#">Record</a></li>
+          <li class="link"><a href="#">Contact</a></li>
+        </ul>
+      </div></header>
+
+      <main>
+  <div class="content_display">
+    <div class="content">
+      <div class="content_bloc order_1 selected">
+        <h2>Bienvenue dans FIFA Arena</h2>
+        <p>
+          Affronte des légendes et stars du football mondial dans des duels tactiques au tour par tour.
+          Choisis ton joueur, exploite ses meilleures statistiques et terrasse l'IA adverse.
+        </p>
+        <ul>
+          <li>11 joueurs jouables avec leurs vraies notes et postes</li>
+          <li>Système de cartes interactif au format écusson</li>
+          <li>Combats rapides basés sur la stratégie et la gestion de vie</li>
+        </ul>
+      </div>
+
+      <div class="content_bloc order_2">
+        <h2>Comment jouer</h2>
+        <p>
+          Sélectionne ton champion dans la liste des joueurs disponibles puis clique sur le bouton
+          <strong>Combat</strong>. L'IA tire automatiquement un adversaire différent parmi le reste de l'effectif.
+        </p>
+        <ul>
+          <li>Chaque joueur commence le duel avec <strong>100 PV</strong></li>
+          <li>À chaque tour, choisis une des trois actions offensives</li>
+          <li>Le premier qui fait tomber la barre de vie adverse à 0 remporte le match</li>
+        </ul>
+      </div>
+
+      <div class="content_bloc order_3">
+        <h2>Les 3 attaques</h2>
+        <p>
+          Chaque compétence utilise une paire de statistiques différente. Adapte ton style de jeu selon le profil de ton joueur :
+        </p>
+        <ul>
+          <li><strong>Percée (Vitesse + Dribble) :</strong> rapide et régulière, idéale pour les ailiers et attaquants techniques.</li>
+          <li><strong>Frappe Lourde (Shoot + Physique) :</strong> très puissante mais plus risquée, parfaite pour les finisseurs.</li>
+          <li><strong>Tacle (Défense + Passe) :</strong> dégâts modestes mais fiables, pensée pour les profils défensifs.</li>
+        </ul>
+      </div>
+
+      <div class="content_bloc order_4">
+        <h2>Une IA adaptative</h2>
+        <p>
+          L'adversaire ne joue pas au hasard : il analyse son état de santé et ses meilleures caractéristiques avant d'agir.
+        </p>
+        <ul>
+          <li>Quand elle est en forme, l'IA privilégie <strong>Percée</strong> ou <strong>Frappe Lourde</strong> selon son profil.</li>
+          <li>Quand sa vie passe sous les 35 PV, elle adopte un jeu plus prudent et mise davantage sur le <strong>Tacle</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="content_bloc order_5">
+        <h2>Un effectif complet</h2>
+        <p>
+          De la cage jusqu'à la pointe de l'attaque, retrouve 11 profils complémentaires :
+        </p>
+        <ul>
+          <li><strong>Défense :</strong> Unai Simón, Aymeric Laporte, Pau Cubarsí, Marc Cucurella, Pedro Porro</li>
+          <li><strong>Milieu :</strong> Rodri, Jude Bellingham, Enzo Fernández</li>
+          <li><strong>Attaque :</strong> Lionel Messi, Kylian Mbappé, Erling Haaland</li>
+        </ul>
+      </div>
+
+      <div class="content_bloc order_6">
+        <h2>Prêt pour le coup d'envoi ?</h2>
+        <p>
+          Chaque duel est unique : les statistiques sont clonées à chaque partie pour garantir des affrontements équitables.
+        </p>
+        <p>
+          Rends-toi dans la section <strong>Combat</strong>, sélectionne ta carte et prouve que tu es le meilleur tacticien sur le terrain.
+        </p>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+ <script src="script.js"></script>
+</html>
